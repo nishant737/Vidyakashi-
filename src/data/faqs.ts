@@ -25,7 +25,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "Does Alva's School offer CBSE, ICSE and State Board education?",
-    a: "The group runs several schools, including Alva's English Medium High School (NCERT syllabus), Alva's Central School (CBSE), Alva's ICSE School and Kannada medium schools. The foundation states it has CBSE and Karnataka state board affiliations. Confirm the board for your child's class with the admissions office.",
+    a: "The group runs several schools, including Alva's English Medium High School (NCERT syllabus), Alva's Central School (CBSE), Alva's ICSE School and Kannada medium schools. The foundation states it has CBSE and Karnataka state board affiliations. In December 2026 Dr. M. Mohan Alva said a new CBSE building and hostel are under construction and an ICSE building is planned for next year. Confirm the board for your child's class with the admissions office.",
     home: true,
   },
   {
@@ -65,7 +65,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "Which famous athletes or national and international sportspersons have studied or trained at Alva's?",
-    a: "A 2021 Tribune report linked seven Olympians to Alva's: Satheesha Rai, MR Poovamma, Dharun, Mohan Kumar, Ashwini Akkunji, Shubha Venkateshan and Dhanalakshmi Shekar. More recently, in September 2026, Alva's athletes won 26 medals and set five meet records at the South Zone Junior Athletics Championship in Puducherry.",
+    a: "A 2021 Tribune report linked seven Olympians to Alva's: Satheesha Rai, MR Poovamma, Dharun, Mohan Kumar, Ashwini Akkunji, Shubha Venkateshan and Dhanalakshmi Shekar. More recently, in September 2026, Alva's athletes won 26 medals and set five meet records at the South Zone Junior Athletics Championship in Puducherry, and in November 2026 Alva's School became overall champions at the Karnataka state U-17 school athletics meet, with 12 athletes qualifying for nationals.",
   },
   {
     q: "How much importance does Alva's give to Indian culture, traditions and values?",
@@ -73,12 +73,21 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "Does Alva's teach Yakshagana, Bharatanatyam, music, theatre and other cultural activities?",
-    a: "Yes. The foundation runs Deemkita Yakshagana Adhyayana Kendra for Yakshagana, Lalithakala Adhyayana Kendra for Bharatanatyam, Carnatic music and painting, and Ranga Adhyayana Kendra for drama, which also brings touring productions to campus, such as the Ninasam theatre festival on 25 and 26 November 2026. Ask the school which of these are open to your child's class.",
+    a: "Yes. The foundation runs Deemkita Yakshagana Adhyayana Kendra for Yakshagana, Lalithakala Adhyayana Kendra for Bharatanatyam, Carnatic music and painting, and Ranga Adhyayana Kendra for drama, which also brings touring productions to campus, such as the Ninasam theatre festival held on 25 and 26 November 2026. Ask the school which of these are open to your child's class.",
     home: true,
   },
   {
     q: "What are Alva's Virasat and Alva's Nudisiri, and do school students participate in them?",
-    a: "Virasat is a national-level classical music and dance festival, and Nudisiri is a Kannada literary and cultural festival, both organised by Alva's Education Foundation in Moodbidri. They run together as Alva's Nudisiri-Virasat from 6 to 10 January 2027, with Vidyarthisiri on 8 January as a dedicated students' day.",
+    a: "Virasat is a national-level classical music and dance festival, and Nudisiri is a Kannada literary and cultural festival, both organised by Alva's Education Foundation in Moodbidri. They run together as Alva's Nudisiri-Virasat from 6 to 10 January 2027, with Vidyarthisiri on 8 January as a dedicated students' day and Yuvasiri on 9 January. Entry for the public is free.",
+  },
+  {
+    q: "How do I register as a delegate for Alva's Nudisiri-Virasat 2027?",
+    a: "Delegate registration opened in December 2026 at nudisiri.alvas.org. Delegates who want accommodation and meals for all five days (6 to 10 January 2027) pay a ₹500 registration fee; the helpline is 81477 21532. Attending the festival without staying needs no registration, as public entry is free.",
+  },
+  {
+    q: "Do I need a recommendation to get admission at Alva's School?",
+    a: "No. Speaking at the Alva's Kindergarten annual day in December 2026, Dr. M. Mohan Alva said admission to Alva's does not require any influence or recommendation. Contact the admissions office on +91 77602 72525 or ao-schools@alvas.org for the current process.",
+    home: true,
   },
   {
     q: "Who is Dr. M. Mohan Alva and why did he start Alva's Education Foundation?",
@@ -119,5 +128,8 @@ export const faqSources = [
   { label: "Udayavani, September 2026", url: "https://udayavani.com/karnataka/alvas-athletes-win-26-medals-set-five-new-meet-records-466181?lang=en" },
   { label: "The Hans India, March 2026", url: "https://www.thehansindia.com/karnataka/ayurveda-educationist-conferred-frav-fellowship-1058113" },
   { label: "Mega Media News, July 2026", url: "https://megamedianews.com/milestone-achievement-national-medical-commission-approves-150-mbbs-seats-for-alvas-medical-college-moodbidri-from-academic-year-2026-27/" },
+  { label: "Udayavani, December 2026 (Nudisiri registration)", url: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603" },
+  { label: "Udayavani, December 2026 (Kindergarten annual day)", url: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en" },
+  { label: "Pingara, November 2026 (state athletics)", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
   { label: "News Karnataka, October 2026", url: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/" },
 ];

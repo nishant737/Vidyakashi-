@@ -1,4 +1,4 @@
-// Facts about Alva's institutions, taken from official / news sources (checked Oct 2026).
+// Facts about Alva's institutions, taken from official / news sources (checked Dec 2026).
 // Keep these accurate and update when new results are announced.
 
 export const alvasSchool = {
@@ -36,6 +36,11 @@ export const nudisiri = {
   virasatEdition: "31st",
   theme: "Kannada Manassu: Bhavishyada Kanasu",
   website: "https://alvas.org",
+  /** Delegate registration opened 5-6 Dec 2026 (Udayavani, 6 Dec 2026). Public entry is free. */
+  delegateFee: "₹500",
+  registrationUrl: "https://nudisiri.alvas.org/#portal",
+  registrationPhone: "81477 21532",
+  registrationSource: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603",
   source: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/",
 };
 
@@ -117,18 +122,41 @@ export const pu2025RankHolders = {
 /** Dated news and milestones for the "Alva's in 2026" timeline. Newest first. */
 export const alvasNews = [
   {
-    date: "25-26 Nov 2026",
-    title: "Ninasam theatre festival at Alva's",
-    text: "Alva's Rangadhyayana Kendra hosts two evenings of Kannada theatre at the V.S. Acharya Auditorium, 6:45 pm, with free entry: Paduka Kireeti on 25 November and Kola on 26 November.",
-    source: { label: "Pingara", url: "https://pingara.com/kannada-news/neenasam-theatre-festival-at-alvas-on-nov-25-and-26/" },
+    date: "6-10 Jan 2027",
+    title: "Alva's Nudisiri-Virasat 2027: delegate registration open",
+    text: "The 17th Nudisiri and 31st Virasat run together for five days at Vidyagiri, with Vidyarthisiri for students on 8 January and Yuvasiri on 9 January. Public entry is free; delegates who want five days of stay and meals register online for ₹500.",
+    source: { label: "Udayavani, 6 Dec 2026", url: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603" },
     upcoming: true,
   },
   {
-    date: "6-10 Jan 2027",
-    title: "Alva's Nudisiri-Virasat comes to Moodbidri",
-    text: "The 17th Nudisiri and 31st Virasat run together for five days, with a students' day on 8 January.",
-    source: { label: "Daijiworld", url: "https://daijiworld.com/news/newsDisplay?newsID=1328964" },
-    upcoming: true,
+    date: "Dec 2026",
+    title: "New CBSE building and hostel under construction",
+    text: "At the Alva's Kindergarten annual day, Dr. M. Mohan Alva said a new CBSE building and hostel are being built, an ICSE building is planned for next year, foundation classes for competitive exams start from Class 6, and admission needs no recommendation.",
+    source: { label: "Udayavani, 5 Dec 2026", url: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en" },
+  },
+  {
+    date: "Dec 2026",
+    title: "Alva's English Medium School annual day 2026-27",
+    text: "Dr. P.V. Bhandary of Dr. A.V. Baliga Memorial Hospital, Udupi opened the annual day on the Krishisiri stage at Vidyagiri, urging parents not to compare children and to limit mobile phone use.",
+    source: { label: "Varthabharati, 4 Dec 2026", url: "https://www.varthabharati.in/dakshinakannada/alvas-english-medium-school-anniversary-2295944" },
+  },
+  {
+    date: "25-26 Nov 2026",
+    title: "Ninasam theatre festival at Alva's",
+    text: "Alva's Rangadhyayana Kendra hosted two free evenings of Kannada theatre at the V.S. Acharya Auditorium: Paduka Kireeti on 25 November and Kola on 26 November.",
+    source: { label: "Pingara", url: "https://pingara.com/kannada-news/neenasam-theatre-festival-at-alvas-on-nov-25-and-26/" },
+  },
+  {
+    date: "Nov 2026",
+    title: "Alva's School are state U-17 athletics champions",
+    text: "At the state school athletics meet at Sri Kanteerava Stadium, Bengaluru (1-3 November), Alva's School won the overall, boys' and girls' titles with 26 medals (11 gold), and 12 athletes qualified for the national school meet in Madhya Pradesh.",
+    source: { label: "Pingara, 6 Nov 2026", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
+  },
+  {
+    date: "Oct 2026",
+    title: "74 medals and 15 records at the district athletics meet",
+    text: "Alva's School athletes won 35 gold, 31 silver and 8 bronze medals at the Dakshina Kannada U-14 and U-17 meet, taking the U-14 boys', U-17 boys' and U-17 girls' team titles.",
+    source: { label: "Udayavani, 29 Oct 2026", url: "https://udayavani.com/karnataka/alvas-school-dominates-dakshina-kannada-district-athletics-74-medals-15-records-377687?lang=en" },
   },
   {
     date: "Sep 2026",
@@ -174,27 +202,19 @@ export const alvasNews = [
   },
 ];
 
-export const guideUpdated = "23 November 2026";
+export const guideUpdated = "17 December 2026";
 /** Same date in ISO format, for structured data and the sitemap. Update both together. */
-export const guideUpdatedISO = "2026-11-23";
+export const guideUpdatedISO = "2026-12-17";
 
 /** Upcoming events, described as schema.org Events. Remove or update them once they have passed. */
 export const alvasEvents = [
-  {
-    name: "Ninasam Theatre Festival at Alva's",
-    description: "Two evenings of Kannada theatre hosted by Alva's Rangadhyayana Kendra: Paduka Kireeti on 25 November and Kola on 26 November.",
-    startDate: "2026-11-25T18:45:00+05:30",
-    endDate: "2026-11-26",
-    venue: "V.S. Acharya Auditorium, Alva's campus",
-    free: true,
-    source: "https://pingara.com/kannada-news/neenasam-theatre-festival-at-alvas-on-nov-25-and-26/",
-  },
   {
     name: "Alva's Nudisiri-Virasat 2027",
     description: "The 17th Alva's Nudisiri literary festival and 31st Alva's Virasat cultural festival, held together on the theme 'Kannada Manassu: Bhavishyada Kanasu'.",
     startDate: "2027-01-06",
     endDate: "2027-01-10",
-    venue: "Moodbidri",
-    source: "https://daijiworld.com/news/newsDisplay?newsID=1328964",
+    venue: "Vidyagiri campus, Moodbidri",
+    free: true,
+    source: "https://nudisiri.alvas.org/",
   },
 ];
