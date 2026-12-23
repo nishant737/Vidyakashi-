@@ -46,6 +46,7 @@ export function GET() {
     "- Playground with a 400 m synthetic track and separate coaches for different events.",
     "- Sports quota for classes 8 to 10 (athletics for boys and girls, basketball for girls) with free hostel, food and coaching; notifications in March and April, then a 20-day selection camp.",
     "- November 2026: Alva's School were overall champions at the Karnataka state U-17 school athletics meet (26 medals, 11 gold); 12 athletes qualified for the national school meet.",
+    "- December 2026: Alva's PU College girls won 11 medals (5 gold) at the state PU athletics meet in Vijayapura; eight qualified for nationals.",
     "- October 2026: 74 medals and 15 meet records at the Dakshina Kannada district U-14 and U-17 athletics meet.",
     `- Olympians linked to Alva's (The Tribune, 2021): ${alvasOlympians.athletes.map((a) => a.name).join(", ")}.`,
     "",

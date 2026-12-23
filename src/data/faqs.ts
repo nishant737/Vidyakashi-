@@ -78,7 +78,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "What are Alva's Virasat and Alva's Nudisiri, and do school students participate in them?",
-    a: "Virasat is a national-level classical music and dance festival, and Nudisiri is a Kannada literary and cultural festival, both organised by Alva's Education Foundation in Moodbidri. They run together as Alva's Nudisiri-Virasat from 6 to 10 January 2027, with Vidyarthisiri on 8 January as a dedicated students' day and Yuvasiri on 9 January. Entry for the public is free.",
+    a: "Virasat is a national-level classical music and dance festival, and Nudisiri is a Kannada literary and cultural festival, both organised by Alva's Education Foundation in Moodbidri. They run together as Alva's Nudisiri-Virasat from 6 to 10 January 2027, with Vidyarthisiri on 8 January as a dedicated students' day and Yuvasiri on 9 January. Vidyarthisiri 2027 will be inaugurated by T.S. Nagabharana and presided over by Vishnupriya, a student of Alva's Central School, and the Nudisiri Honorary Award 2027 goes to Dr. S.P. Yoganna on 9 January. Entry for the public is free.",
   },
   {
     q: "How do I register as a delegate for Alva's Nudisiri-Virasat 2027?",
@@ -130,6 +130,8 @@ export const faqSources = [
   { label: "Mega Media News, July 2026", url: "https://megamedianews.com/milestone-achievement-national-medical-commission-approves-150-mbbs-seats-for-alvas-medical-college-moodbidri-from-academic-year-2026-27/" },
   { label: "Udayavani, December 2026 (Nudisiri registration)", url: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603" },
   { label: "Udayavani, December 2026 (Kindergarten annual day)", url: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en" },
+  { label: "Udayavani, December 2026 (Vidyarthisiri 2027)", url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en" },
+  { label: "Star of Mysore, December 2026 (Nudisiri Award)", url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award/" },
   { label: "Pingara, November 2026 (state athletics)", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
   { label: "News Karnataka, October 2026", url: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/" },
 ];

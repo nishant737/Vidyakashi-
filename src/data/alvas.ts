@@ -129,6 +129,30 @@ export const alvasNews = [
     upcoming: true,
   },
   {
+    date: "22 Dec 2026",
+    title: "Dr. S.P. Yoganna to receive the Alva's Nudisiri Award 2027",
+    text: "The Mysuru medical writer and Suyog Hospital chairman, author of more than 90 works of Kannada medical literature, will receive the Alva's Nudisiri Honorary Award (₹25,000) on 9 January at Vidyagiri.",
+    source: { label: "Star of Mysore, 22 Dec 2026", url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award/" },
+  },
+  {
+    date: "19 Dec 2026",
+    title: "Alva's PU College girls win 11 medals at the state meet",
+    text: "At the state PU girls' athletics meet in Vijayapura, Alva's PU College won 5 gold, 2 silver and 4 bronze medals, including Bhanavi's 200 m and 400 m double and the 4x400 m relay; eight athletes qualified for nationals.",
+    source: { label: "Udayavani, 19 Dec 2026", url: "https://udayavani.com/karnataka/alvas-pu-college-athletes-win-11-medals-at-state-level-athletics-meet-699656?lang=en" },
+  },
+  {
+    date: "19 Dec 2026",
+    title: "District Scouts and Guides sports meet in Moodbidri",
+    text: "Dr. M. Mohan Alva, also Chief Commissioner of Bharat Scouts and Guides for Dakshina Kannada, opened the district-level sports meet at Swarajya Maidan, organised with Alva's Education Foundation.",
+    source: { label: "Udayavani, 19 Dec 2026", url: "https://udayavani.com/karnataka/scouts-and-guides-sports-meet-provides-a-platform-to-showcase-students-talents-dr-m-mohan-alva-413964?lang=en" },
+  },
+  {
+    date: "12 Dec 2026",
+    title: "Vidyarthisiri 2027: T.S. Nagabharana to inaugurate, Alva's student to preside",
+    text: "The students' literary conference on 8 January will be opened by the film director T.S. Nagabharana and presided over by Vishnupriya of Alva's Central School, at the Na. D'Souza Auditorium, Vidyagiri.",
+    source: { label: "Udayavani, 12 Dec 2026", url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en" },
+  },
+  {
     date: "Dec 2026",
     title: "New CBSE building and hostel under construction",
     text: "At the Alva's Kindergarten annual day, Dr. M. Mohan Alva said a new CBSE building and hostel are being built, an ICSE building is planned for next year, foundation classes for competitive exams start from Class 6, and admission needs no recommendation.",
@@ -202,9 +226,9 @@ export const alvasNews = [
   },
 ];
 
-export const guideUpdated = "17 December 2026";
+export const guideUpdated = "23 December 2026";
 /** Same date in ISO format, for structured data and the sitemap. Update both together. */
-export const guideUpdatedISO = "2026-12-17";
+export const guideUpdatedISO = "2026-12-23";
 
 /** Upcoming events, described as schema.org Events. Remove or update them once they have passed. */
 export const alvasEvents = [

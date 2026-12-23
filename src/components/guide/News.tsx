@@ -1,4 +1,4 @@
-import { alvasNews, guideUpdated } from "@/data/alvas";
+import { alvasNews, alvasSchool, guideUpdated } from "@/data/alvas";
 import { SectionHeader } from "./ui";
 
 export default function News() {
@@ -40,6 +40,14 @@ export default function News() {
             </li>
           ))}
         </ol>
+
+        <p className="mt-10 text-center text-sm text-navy/70">
+          For admissions and official announcements, visit the{" "}
+          <a href={alvasSchool.website} target="_blank" rel="noopener" className="font-semibold text-orange-deep underline">
+            {alvasSchool.name} website
+          </a>
+          .
+        </p>
       </div>
     </section>
   );
