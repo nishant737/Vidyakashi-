@@ -123,7 +123,7 @@ export const faqSources = [
   { label: "Daijiworld, May 2012", url: "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=138204" },
   { label: "Daijiworld, April 2026", url: "https://www.daijiworld.com/news/newsDisplay?newsID=1311438" },
   { label: "Daijiworld, May 2018", url: "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=508753" },
-  { label: "Mangalore Today, April 2026", url: "https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html" },
+  { label: "Mangalore Today, April 2026 (archived copy)", url: "https://web.archive.org/web/20260424054903/https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html" },
   { label: "Pingara, November 2026", url: "https://pingara.com/kannada-news/neenasam-theatre-festival-at-alvas-on-nov-25-and-26/" },
   { label: "Udayavani, September 2026", url: "https://udayavani.com/karnataka/alvas-athletes-win-26-medals-set-five-new-meet-records-466181?lang=en" },
   { label: "The Hans India, March 2026", url: "https://www.thehansindia.com/karnataka/ayurveda-educationist-conferred-frav-fellowship-1058113" },

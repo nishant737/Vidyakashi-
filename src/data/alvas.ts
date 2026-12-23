@@ -82,12 +82,13 @@ export const alvasOlympians = {
 
 /** SSLC highlights for Alva's schools, from news reports. */
 export const alvasSslc = {
+  /** The Mangalore Today domain was later taken over by a spam site, so these link the archived copy. */
   /** Karnataka SSLC 2026, results announced 23 April 2026 (Mangalore Today, 24 April 2026). */
   y2026: {
     statePass: "94.1%",
     dkPass: "98.40%",
     alvasTopper: { name: "Shadhvi P V", school: "Alva's School, Moodbidri", marks: 622 },
-    source: "https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html",
+    source: "https://web.archive.org/web/20260424054903/https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html",
     taluk: "https://newskarnataka.com/mangaluru/moodabidri-tops-dakshina-kannada-in-sslc-2026-sullia-second/26042026",
   },
   /** SSLC 2018 (Daijiworld, 9 May 2018). */
@@ -210,7 +211,7 @@ export const alvasNews = [
     date: "Apr 2026",
     title: "622/625 in SSLC, and Moodabidri tops the district",
     text: "Shadhvi P V of Alva's School scored 622, as Dakshina Kannada ranked first in Karnataka.",
-    source: { label: "Mangalore Today", url: "https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html" },
+    source: { label: "Mangalore Today, 24 Apr 2026 (archived copy)", url: "https://web.archive.org/web/20260424054903/https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html" },
   },
   {
     date: "Apr 2026",

@@ -18,7 +18,9 @@ export const organization = {
   "@id": id("organization"),
   name: site.name,
   url: site.url,
-  logo: `${site.url}/logo.png`,
+  logo: { "@type": "ImageObject", url: `${site.url}/logo.png`, width: 421, height: 283 },
+  description: "An independent parent's guide to Alva's English Medium High School, Moodbidri, built from official records and published news reports.",
+  knowsAbout: ["Alva's English Medium High School", "Alva's Education Foundation", "Schools in Moodbidri", "Karnataka SSLC results"],
 };
 
 export const website = {
@@ -28,6 +30,7 @@ export const website = {
   url: site.url,
   inLanguage: "en-IN",
   publisher: { "@id": id("organization") },
+  about: { "@id": id("alvas-high-school") },
 };
 
 export const school = {
@@ -92,6 +95,7 @@ export function webPage(path: string, name: string, description: string) {
     description,
     inLanguage: "en-IN",
     dateModified: guideUpdatedISO,
+    primaryImageOfPage: { "@type": "ImageObject", url: `${site.url}/opengraph-image`, width: 1200, height: 630 },
     isPartOf: { "@id": id("website") },
     about: [{ "@id": id("alvas-high-school") }, { "@id": id("alvas-foundation") }],
     publisher: { "@id": id("organization") },

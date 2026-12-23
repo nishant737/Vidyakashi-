@@ -11,11 +11,15 @@ const title = "Alva's School Moodbidri FAQ: Fees, Hostel, Results";
 const description =
   "Answers to common questions about Alva's School, Moodbidri: boards, fees, hostels, results, sports quota, free education, culture and Dr. M. Mohan Alva.";
 
+// The page sets its own openGraph, which replaces the layout's, so name the shared card here.
+const ogImage = { url: "/opengraph-image", width: 1200, height: 630, alt: "Alva's School, Moodbidri: a parent's guide by Vidyakashi" };
+
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/alvas-school-faq" },
-  openGraph: { title, description, type: "article", url: "/alvas-school-faq", images: ["/hero-india.jpg"] },
+  openGraph: { title, description, type: "article", url: "/alvas-school-faq", siteName: site.name, locale: "en_IN", images: [ogImage] },
+  twitter: { card: "summary_large_image", title, description, images: [ogImage.url] },
 };
 
 export default function AlvasSchoolFaq() {
