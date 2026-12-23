@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Lexend } from "next/font/google";
-import Splash from "@/components/Splash";
 import { home, site } from "@/data/site";
 import "./globals.css";
 
@@ -52,20 +51,14 @@ export const metadata: Metadata = {
   },
 };
 
-// Runs before first paint so returning pages in a visit never flash the splash.
-const splashOncePerVisit = `try{if(sessionStorage.getItem("splash-seen"))document.documentElement.classList.add("no-splash");sessionStorage.setItem("splash-seen","1")}catch(e){}`;
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
       className={`${inter.variable} ${lexend.variable} h-full antialiased`}
-      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col font-sans">
-        <script dangerouslySetInnerHTML={{ __html: splashOncePerVisit }} />
-        <Splash />
-        <div className="site-enter flex flex-1 flex-col">{children}</div>
+        <div className="flex flex-1 flex-col">{children}</div>
       </body>
     </html>
   );

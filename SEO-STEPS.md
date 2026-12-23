@@ -25,7 +25,6 @@ Your to-do list for getting vidyakashi.in found on Google and Bing, and quoted b
 1. **Who runs Vidyakashi?** Google and the AI engines trust a site more when they can see who is behind it. Send me a name or organisation, a short bio, and a real email or phone number. I'll add an About page, author details in the structured data, and switch on the contact section. The contact details in `src/data/site.ts` are placeholders right now.
 2. **Social profiles.** Send me the links to any Instagram, YouTube, Facebook or X accounts for Vidyakashi. I'll add them to the structured data (`sameAs`), which helps search engines connect your brand across sites.
 3. **vidyakashi.com ("Vidyakashi Career Academy")**: if this site is yours too, add a link from it to vidyakashi.in. A link from a related site of your own is the easiest good backlink you can get.
-4. **The opening splash screen** hides the page for about 1 second on the first visit. That delays Google's speed score (LCP). Removing it, or shortening it to about 0.3 s, would help. Tell me which you prefer.
 
 ## Every week (15 to 30 minutes)
 
@@ -60,5 +59,6 @@ Your to-do list for getting vidyakashi.in found on Google and Bing, and quoted b
 - The homepage FAQ section now links to the full FAQ page.
 - Replaced a source link whose domain (mangaloretoday.com) now serves a spam site with the archived copy.
 - Richer Organization, WebSite and WebPage structured data.
+- Removed the opening splash screen, which hid the page for about 1 second on first visits and slowed Google's speed score (LCP).
 - Spots for Search Console verification tokens (`GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION`).
 - Already in place before: canonical URLs, sitemap, robots.txt, FAQPage, Event and School structured data, `/llms.txt` for AI tools, and dated sources on every claim.
