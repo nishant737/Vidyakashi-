@@ -25,7 +25,7 @@ export default function Sports() {
           dark
           eyebrow="Sports"
           title="Where talent is coached, not just encouraged"
-          intro="Alva's runs structured coaching alongside school. A 2021 report said the foundation had adopted more than 5,000 sportspersons, and in September 2026 its athletes won 26 medals and set five meet records at the South Zone Junior Athletics Championship. In November 2026 Alva's School were overall champions at the Karnataka state U-17 school athletics meet, sending 12 athletes to nationals."
+          intro="Alva's runs structured coaching alongside school. A 2021 report said the foundation had adopted more than 5,000 sportspersons, and in September 2026 its athletes won 26 medals and set five meet records at the South Zone Junior Athletics Championship. In November 2026 Alva's School were overall champions at the Karnataka state U-17 school athletics meet, sending 12 athletes to nationals, and in December 2026 Alva's PU College girls won 11 medals at the state PU athletics meet, with eight qualifying for nationals."
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
@@ -78,6 +78,7 @@ export default function Sports() {
               { label: "The Tribune, July 2021", url: alvasOlympians.source },
               { label: "Udayavani, September 2026", url: "https://udayavani.com/karnataka/alvas-athletes-win-26-medals-set-five-new-meet-records-466181?lang=en" },
               { label: "Pingara, November 2026", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
+              { label: "Udayavani, December 2026", url: "https://udayavani.com/karnataka/alvas-pu-college-athletes-win-11-medals-at-state-level-athletics-meet-699656?lang=en" },
             ]}
           />
         </div>

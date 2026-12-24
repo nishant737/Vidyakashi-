@@ -9,6 +9,14 @@ const steps = [
   { title: "Apply for the sports quota if relevant", text: "For classes 8 to 10, watch for notifications in March and April and prepare for the 20-day selection camp." },
 ];
 
+// Announced by Dr. M. Mohan Alva at the Alva's Kindergarten annual day (Udayavani, 5 Dec 2026).
+const whatsNew = [
+  "Admission needs no influence or recommendation",
+  "A new CBSE building and hostel are under construction",
+  "An ICSE building is planned for 2027",
+  "Foundation classes for competitive exams start from class 6",
+];
+
 const askAbout = [
   "Current fees, as these are not published online",
   "The latest SSLC results for the high school",
@@ -26,7 +34,26 @@ export default function Admissions() {
           intro="Admissions are handled directly by the school office. These steps help you prepare."
         />
 
-        <ol className="mt-12 grid gap-5 lg:grid-cols-3">
+        <div className="mt-12 rounded-[2rem] bg-sun/25 p-6 ring-1 ring-sun sm:p-8">
+          <h3 className="text-center font-display text-xl font-semibold text-navy lg:text-left">
+            New for 2027-28
+          </h3>
+          <ul className="mt-4 grid gap-3 text-sm leading-relaxed text-navy/80 sm:grid-cols-2">
+            {whatsNew.map((w) => (
+              <Bullet key={w}>{w}</Bullet>
+            ))}
+          </ul>
+          <a
+            href="https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en"
+            target="_blank"
+            rel="noopener"
+            className="mt-4 inline-block text-xs text-navy/50 underline hover:text-orange-deep"
+          >
+            Source: Udayavani, 5 Dec 2026
+          </a>
+        </div>
+
+        <ol className="mt-8 grid gap-5 lg:grid-cols-3">
           {steps.map((s, i) => (
             <li key={s.title} className={`${card} text-center lg:text-left`}>
               <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-sun font-display font-bold text-navy">

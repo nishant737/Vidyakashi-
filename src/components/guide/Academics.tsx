@@ -19,6 +19,7 @@ const milestones = [
 const support = [
   `${alvasSchool.syllabus} syllabus taught in English, with at most ${alvasSchool.maxClassSize} students per class`,
   "Regular IIT coaching by experienced teachers",
+  "Foundation classes for competitive exams from class 6 (announced December 2026)",
   "Special coaching and counselling for slow learners",
   "A vacation crash course for students promoted to class 9",
 ];
@@ -137,6 +138,7 @@ export default function Academics() {
               { label: "Mangalore Today 2026", url: alvasSslc.y2026.source },
               { label: "Daijiworld 2026", url: puc2026.toppersSource },
               { label: "Alva's PU College", url: pu2025RankHolders.source },
+              { label: "Udayavani, December 2026", url: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en" },
             ]}
           />
         </div>

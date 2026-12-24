@@ -69,7 +69,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "How much importance does Alva's give to Indian culture, traditions and values?",
-    a: "Culture is central to the foundation's stated vision of giving students a strong cultural identity. It runs training in classical and folk arts, and hosts annual programmes such as Alva's Virasat and Alva's Nudisiri.",
+    a: "Culture is central to the foundation's stated vision of giving students a strong cultural identity. It runs training in classical and folk arts, and hosts annual programmes such as Alva's Virasat and Alva's Nudisiri. Festivals of different faiths are celebrated on campus too: the foundation's Christmas 2026 celebration drew about 8,000 people, with 350 students singing carols.",
   },
   {
     q: "Does Alva's teach Yakshagana, Bharatanatyam, music, theatre and other cultural activities?",
@@ -91,7 +91,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "Who is Dr. M. Mohan Alva and why did he start Alva's Education Foundation?",
-    a: "Dr. M. Mohan Alva is a physician and philanthropist who founded Alva's Education Foundation in Moodbidri, which began in 1995. The foundation's stated aim is to provide quality education while anchoring young people in cultural values and patriotism. In 2026 he received the FRAV Fellowship from the Rashtriya Ayurveda Vidyapeeth and the Yakshadhruva Mahaposaka Award.",
+    a: "Dr. M. Mohan Alva is a physician and philanthropist who founded Alva's Education Foundation in Moodbidri, which began in 1995. The foundation's stated aim is to provide quality education while anchoring young people in cultural values and patriotism. In 2026 he received the FRAV Fellowship from the Rashtriya Ayurveda Vidyapeeth and the Yakshadhruva Mahaposaka Award. He is also Chief Commissioner of the Bharat Scouts and Guides for Dakshina Kannada district.",
     home: true,
   },
   {
@@ -105,7 +105,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "How does Alva's balance academics, competitive exams, sports and extracurricular activities for residential students?",
-    a: "The school pairs the NCERT syllabus with regular IIT coaching and support for slow learners, alongside sports coaching and activities such as yoga, drawing, Scouts and Guides, music and dance. Ask how the timetable works for your child's class.",
+    a: "The school pairs the NCERT syllabus with regular IIT coaching, foundation classes for competitive exams from class 6 (announced in December 2026) and support for slow learners, alongside sports coaching and activities such as yoga, drawing, Scouts and Guides, music and dance. Ask how the timetable works for your child's class.",
   },
   {
     q: "Should I send my child to Alva's residential school? What are the advantages and disadvantages?",
@@ -131,6 +131,8 @@ export const faqSources = [
   { label: "Udayavani, December 2026 (Nudisiri registration)", url: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603" },
   { label: "Udayavani, December 2026 (Kindergarten annual day)", url: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en" },
   { label: "Udayavani, December 2026 (Vidyarthisiri 2027)", url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en" },
+  { label: "Pingara, December 2026 (Christmas at Alva's)", url: "https://pingara.com/english-news/christmas-spiriit-comes-alive-at-alvas-with-8000-participants-and-350-student-carol-singers/" },
+  { label: "Udayavani, December 2026 (Scouts and Guides meet)", url: "https://udayavani.com/karnataka/scouts-and-guides-sports-meet-provides-a-platform-to-showcase-students-talents-dr-m-mohan-alva-413964?lang=en" },
   { label: "Star of Mysore, December 2026 (Nudisiri Award)", url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award/" },
   { label: "Pingara, November 2026 (state athletics)", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
   { label: "News Karnataka, October 2026", url: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/" },

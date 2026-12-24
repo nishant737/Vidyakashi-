@@ -41,6 +41,14 @@ export const nudisiri = {
   registrationUrl: "https://nudisiri.alvas.org/#portal",
   registrationPhone: "81477 21532",
   registrationSource: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603",
+  /** Udayavani, 8 Oct 2026. */
+  president: "Dr. Narahalli Balasubrahmanya",
+  inaugurator: "Vishweshwar Bhat",
+  programmeSource: "https://udayavani.com/karnataka/alvas-nudisiri-virasat-2027-five-day-national-cultural-festival-to-be-held-in-moodbidri-from-january-6-to-10-274367?lang=en",
+  /** Udayavani, 12 Dec 2026. */
+  vidyarthisiri: { inaugurator: "T.S. Nagabharana", president: "Vishnupriya of Alva's Central School", source: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en" },
+  /** Star of Mysore, 22 Dec 2026. */
+  award: { name: "Alva's Nudisiri Honorary Award 2027", recipient: "Dr. S.P. Yoganna", source: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award/" },
   source: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/",
 };
 
@@ -130,6 +138,12 @@ export const alvasNews = [
     upcoming: true,
   },
   {
+    date: "Dec 2026",
+    title: "Christmas at Alva's: 8,000 people and 350 student carol singers",
+    text: "Archbishop Emeritus Bernard Blasius Moras of Bengaluru was chief guest at the foundation's Christmas celebration in the Vidyagiri auditorium, where about 350 students sang carols and staged a live Nativity scene.",
+    source: { label: "Pingara, 23 Dec 2026", url: "https://pingara.com/english-news/christmas-spiriit-comes-alive-at-alvas-with-8000-participants-and-350-student-carol-singers/" },
+  },
+  {
     date: "22 Dec 2026",
     title: "Dr. S.P. Yoganna to receive the Alva's Nudisiri Award 2027",
     text: "The Mysuru medical writer and Suyog Hospital chairman, author of more than 90 works of Kannada medical literature, will receive the Alva's Nudisiri Honorary Award (₹25,000) on 9 January at Vidyagiri.",
@@ -164,6 +178,12 @@ export const alvasNews = [
     title: "Alva's English Medium School annual day 2026-27",
     text: "Dr. P.V. Bhandary of Dr. A.V. Baliga Memorial Hospital, Udupi opened the annual day on the Krishisiri stage at Vidyagiri, urging parents not to compare children and to limit mobile phone use.",
     source: { label: "Varthabharati, 4 Dec 2026", url: "https://www.varthabharati.in/dakshinakannada/alvas-english-medium-school-anniversary-2295944" },
+  },
+  {
+    date: "Nov 2026",
+    title: "Waste management knowledge centre planned for the campus",
+    text: "At a Hasiru Samvada programme on 'Waste to Wealth', the foundation said it will set up a waste management knowledge centre at Moodbidri and send students to Indore on a field study.",
+    source: { label: "Udayavani, 16 Nov 2026", url: "https://udayavani.com/karnataka/alvas-education-foundation-to-establish-waste-management-knowledge-centre-in-moodbidri-303686?lang=en" },
   },
   {
     date: "25-26 Nov 2026",
@@ -227,9 +247,9 @@ export const alvasNews = [
   },
 ];
 
-export const guideUpdated = "23 December 2026";
+export const guideUpdated = "24 December 2026";
 /** Same date in ISO format, for structured data and the sitemap. Update both together. */
-export const guideUpdatedISO = "2026-12-23";
+export const guideUpdatedISO = "2026-12-24";
 
 /** Upcoming events, described as schema.org Events. Remove or update them once they have passed. */
 export const alvasEvents = [

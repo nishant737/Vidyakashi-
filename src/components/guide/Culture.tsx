@@ -10,8 +10,9 @@ const schoolActivities = [
 
 const festival = [
   { day: "6 Jan", text: "Virasat opens with a cultural procession and Ganga Aarti" },
-  { day: "8 Jan", text: "Alva's Vidyarthisiri, a dedicated day for students" },
-  { day: "9 Jan", text: "Alva's Yuvasiri, a day for young people" },
+  { day: "7 Jan", text: `Nudisiri opens, inaugurated by ${nudisiri.inaugurator} and presided over by ${nudisiri.president}` },
+  { day: "8 Jan", text: `Alva's Vidyarthisiri for students, opened by ${nudisiri.vidyarthisiri.inaugurator} and presided over by ${nudisiri.vidyarthisiri.president}` },
+  { day: "9 Jan", text: `Alva's Yuvasiri for young people; ${nudisiri.award.name} to ${nudisiri.award.recipient}` },
   { day: "6-10 Jan", text: "Literary sessions, Virasat Awards, a Scouts and Guides Jamboree and five exhibitions" },
 ];
 
@@ -79,7 +80,10 @@ export default function Culture() {
               { label: "foundation vision", url: alvasFoundation.visionSource },
               { label: "Daijiworld, October 2026", url: "https://daijiworld.com/news/newsDisplay?newsID=1328964" },
               { label: "Alva's Nudisiri", url: "https://alvas.org/alvas-celebrations/alvas-nudisiri/" },
+              { label: "Udayavani, October 2026", url: nudisiri.programmeSource },
               { label: "Udayavani, December 2026", url: nudisiri.registrationSource },
+              { label: "Udayavani, December 2026 (Vidyarthisiri)", url: nudisiri.vidyarthisiri.source },
+              { label: "Star of Mysore, December 2026", url: nudisiri.award.source },
             ]}
           />
         </div>
