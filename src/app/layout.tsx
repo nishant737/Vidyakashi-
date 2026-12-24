@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   verification,
   openGraph: {
-    title: "Alva's School Moodbidri: A Parent's Guide | Vidyakashi",
+    title: "Alva's School Moodbidri: Residential School & Hostel Guide | Vidyakashi",
     description,
     url: "/",
     type: "website",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alva's School Moodbidri: A Parent's Guide",
+    title: "Alva's School Moodbidri: Residential School & Hostel Guide",
     description,
   },
 };

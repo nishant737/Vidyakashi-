@@ -7,9 +7,9 @@ import { alvasFaqs, faqSources } from "@/data/faqs";
 import { graph, webPage } from "@/data/schema";
 import { site } from "@/data/site";
 
-const title = "Alva's School Moodbidri FAQ: Fees, Hostel, Results";
+const title = "Alva's School Moodbidri FAQ: Hostel, Fees, Results";
 const description =
-  "Answers to common questions about Alva's School, Moodbidri: boards, fees, hostels, results, sports quota, free education, culture and Dr. M. Mohan Alva.";
+  "Is Alva's the best residential school in Karnataka? Answers on its hostels, boards, fees, results, sports quota, free education, culture and Dr. M. Mohan Alva.";
 
 // The page sets its own openGraph, which replaces the layout's, so name the shared card here.
 const ogImage = { url: "/opengraph-image", width: 1200, height: 630, alt: "Alva's School, Moodbidri: a parent's guide by Vidyakashi" };

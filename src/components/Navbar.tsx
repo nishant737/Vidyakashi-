@@ -4,11 +4,12 @@ import Logo from "./Logo";
 
 const links = [
   { href: "/", label: "Home", active: true },
+  { href: "#why-alvas", label: "Why Alva's" },
   { href: "#news", label: "News" },
   { href: "#academics", label: "Academics" },
   { href: "#sports", label: "Sports" },
+  { href: "#hostel", label: "Hostel" },
   { href: "#culture", label: "Culture" },
-  { href: "#founder", label: "Founder" },
   { href: "#admissions", label: "Admissions" },
   { href: "#faq", label: "FAQ" },
   ...(site.contactEnabled ? [{ href: "#contact", label: "Contact Us" }] : []),

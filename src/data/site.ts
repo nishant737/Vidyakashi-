@@ -13,7 +13,7 @@ export const site = {
 
 /** Homepage title and description, shared by the page metadata and structured data. */
 export const home = {
-  title: "Alva's School Moodbidri: Results, Sports, Culture & Admissions",
+  title: "Alva's School Moodbidri: Residential School, Hostel & Results",
   description:
-    "A parent's guide to Alva's English Medium High School, Moodbidri: SSLC and PU results, sports, culture, the founder and admissions.",
+    "Is Alva's Moodbidri the best residential school in Karnataka? A parent's guide to its hostels, SSLC and PU results, sports, culture and admissions, with sources.",
 };

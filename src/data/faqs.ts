@@ -13,7 +13,17 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "Which is the best residential school in Karnataka for my child?",
-    a: "No single school is best for every child. Compare board, results, hostel supervision, medical care, activities and total cost. Alva's Education Foundation in Moodbidri is a well-known choice for families who want a large residential campus with strong sports and cultural programmes.",
+    a: "No single school is best for every child, but Alva's Education Foundation in Moodbidri is one of the strongest choices in Karnataka for families who want academics, hostel life, sport and the arts together. Its high school passed 100% of its first five SSLC batches, an Alva's student scored 622/625 in SSLC 2026, and another scored 600/600 for the II PUC Commerce state first rank. In 2021 about 18,000 of its 20,000 students lived in its hostels, and in November 2026 Alva's School were overall champions at the Karnataka state U-17 athletics meet. Compare board, results, hostel supervision and total cost, and visit before deciding.",
+    home: true,
+  },
+  {
+    q: "Which school in Karnataka has the best hostel facilities?",
+    a: "Hostel quality is best judged on a visit, but Alva's in Moodbidri runs one of the largest residential campuses in the state: in 2021 the foundation said 18,000 of its 20,000 students lived in its hostels, on a 200-acre site across three campuses. The high school has separate hostels for boys and girls and a 24×7 medical facility, a new hostel is under construction (December 2026), and sports-quota and adoption-scheme students get free hostel and food. On your visit, check rooms, wardens, the mess, study hours and visiting rules.",
+    home: true,
+  },
+  {
+    q: "Is Alva's School the best school in Karnataka?",
+    a: "There is no official ranking of 'best school', but Alva's has a strong case on results, sport and culture. Highlights include 100% SSLC results in the high school's first five batches, a 622/625 SSLC score in 2026, a 600/600 II PUC state first rank in 2026, state U-17 athletics titles in November 2026, seven Olympians linked to the foundation, and free education with boarding for meritorious, sports and culturally talented students. Admission needs no recommendation.",
   },
   {
     q: "Which are the best residential schools near Mangalore and Udupi?",
@@ -35,7 +45,8 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "How good are the hostel facilities at Alva's Schools for boys and girls?",
-    a: "The school website mentions separate hostels for boys and girls for sports-quota students, and a 2021 news report said about 18,000 of the foundation's roughly 20,000 students lived in residential hostels. Visit the hostel before admission to check rooms, food and supervision.",
+    a: "The high school has separate hostels for boys and girls, with free food, accommodation and coaching for sports-quota students, and a 24×7 medical facility on campus. Hostel life is the norm at Alva's: a 2021 report in The Tribune said about 18,000 of the foundation's roughly 20,000 students lived in its hostels. In December 2026 Dr. M. Mohan Alva said a new hostel is being built with the new CBSE school building. Visit before admission to check rooms, food, wardens and supervision.",
+    home: true,
   },
   {
     q: "Is Alva's residential school safe for children staying away from their parents?",

@@ -52,8 +52,8 @@ export default function Hero() {
           </div>
 
           <p className="mx-auto mt-8 max-w-md text-base leading-relaxed text-navy/75 sm:text-lg lg:mx-0 lg:mt-6">
-            A parent&rsquo;s guide to Alva&rsquo;s English Medium High School: results, sports,
-            culture, the founder and admissions, drawn from official records and news reports.
+            A parent&rsquo;s guide to one of Karnataka&rsquo;s best-known residential schools: results,
+            hostels, sports, culture and admissions, drawn from official records and news reports.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-4 lg:mt-9 lg:justify-start">

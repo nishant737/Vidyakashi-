@@ -5,9 +5,11 @@ import { site } from "@/data/site";
 
 const guideLinks = [
   { href: "/#overview", label: "At a glance" },
+  { href: "/#why-alvas", label: "Why Alva's" },
   { href: "/#news", label: "Alva's in 2026" },
   { href: "/#academics", label: "Academics & results" },
   { href: "/#sports", label: "Sports" },
+  { href: "/#hostel", label: "Hostel & residential life" },
   { href: "/#culture", label: "Culture" },
   { href: "/#founder", label: "The founder" },
   { href: "/#admissions", label: "Admissions" },

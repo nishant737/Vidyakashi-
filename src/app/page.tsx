@@ -10,6 +10,8 @@ import OtherSchools from "@/components/guide/OtherSchools";
 import Overview from "@/components/guide/Overview";
 import Sports from "@/components/guide/Sports";
 import News from "@/components/guide/News";
+import Hostel from "@/components/guide/Hostel";
+import WhyAlvas from "@/components/guide/WhyAlvas";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import { events, foundation, founder, graph, organization, school, webPage, website } from "@/data/schema";
@@ -37,9 +39,11 @@ export default function Home() {
         <Navbar />
         <Hero />
         <Overview />
+        <WhyAlvas />
         <News />
         <Academics />
         <Sports />
+        <Hostel />
         <Culture />
         <Founder />
         <Admissions />

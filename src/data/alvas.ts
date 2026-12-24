@@ -263,3 +263,24 @@ export const alvasEvents = [
     source: "https://nudisiri.alvas.org/",
   },
 ];
+
+/** Hostel and residential facts. Only what official pages or news reports state. */
+export const alvasHostel = {
+  /** The Tribune (IANS), 19 July 2021: Dr. M. Mohan Alva, foundation-wide figures. */
+  residents: "18,000",
+  totalStudents: "20,000",
+  campusAcres: 200,
+  campuses: 3,
+  athletesAdoptedPerYear: "600-700",
+  tribuneSource: "https://www.tribuneindia.com/news/schools/from-atlanta-to-tokyo-this-karnataka-institute-has-sent-7-olympians-285380",
+  /** From the high school's website. */
+  schoolFacts: [
+    "Separate hostels for boys and girls, with free food, accommodation and coaching for sports-quota students",
+    "24×7 medical facility on campus",
+    "Transport available, and a special fee concession for local students",
+  ],
+  schoolSource: "https://alvasschools.com/alvas-english-medium-high-school/",
+  /** Udayavani, 5 Dec 2026. */
+  newHostel: "A new CBSE school building and hostel are under construction (December 2026)",
+  newHostelSource: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en",
+};
