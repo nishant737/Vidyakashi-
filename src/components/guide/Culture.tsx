@@ -9,7 +9,7 @@ const schoolActivities = [
 ];
 
 const festival = [
-  { day: "6 Jan", text: "Virasat opens with a cultural procession and Ganga Aarti" },
+  { day: "6 Jan", text: `Virasat opens with a cultural procession and Ganga Aarti; ${nudisiri.virasatAward.name} to ${nudisiri.virasatAward.recipients.join(" and ")}` },
   { day: "7 Jan", text: `Nudisiri opens, inaugurated by ${nudisiri.inaugurator} and presided over by ${nudisiri.president}` },
   { day: "8 Jan", text: `Alva's Vidyarthisiri for students, opened by ${nudisiri.vidyarthisiri.inaugurator} and presided over by ${nudisiri.vidyarthisiri.president}` },
   { day: "9 Jan", text: `Alva's Yuvasiri for young people; ${nudisiri.award.name} to ${nudisiri.award.recipient}` },
@@ -53,7 +53,7 @@ export default function Culture() {
               {nudisiri.combinedName}, {nudisiri.dates}
             </h3>
             <p className="mt-2 text-center text-sm text-white/70 lg:text-left">
-              The {nudisiri.nudisiriEdition} Nudisiri literary festival and {nudisiri.virasatEdition} Virasat cultural
+              The {nudisiri.nudisiriEdition} Nudisiri literary festival and the Alva&rsquo;s Virasat cultural
               festival, held together on the theme &ldquo;{nudisiri.theme}&rdquo;. The foundation says Nudisiri has
               grown from about 4,000 to about 9,000 delegates a year. Public entry is free; delegate registration (
               {nudisiri.delegateFee} for five days of stay and meals) is open at{" "}
@@ -84,6 +84,7 @@ export default function Culture() {
               { label: "Udayavani, December 2026", url: nudisiri.registrationSource },
               { label: "Udayavani, December 2026 (Vidyarthisiri)", url: nudisiri.vidyarthisiri.source },
               { label: "Star of Mysore, December 2026", url: nudisiri.award.source },
+              { label: "Udayavani, December 2026 (Virasat Award)", url: nudisiri.virasatAward.source },
             ]}
           />
         </div>

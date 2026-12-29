@@ -30,7 +30,7 @@ export default function Hostel() {
       <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <SectionHeader
           eyebrow="Hostel & residential life"
-          title="A residential campus where most students live on site"
+          title="Hostel facilities at Alva's: a campus where most students live on site"
           intro={`Alva's is one of Karnataka's largest residential education campuses: in 2021 the foundation said ${alvasHostel.residents} of its ${alvasHostel.totalStudents} students lived in its hostels. The high school has separate hostels for boys and girls, and a new hostel is being built alongside a new CBSE school building.`}
         />
 

@@ -14,7 +14,8 @@ export default function Founder() {
                 A physician and philanthropist, {alvasFoundation.founder} founded {alvasFoundation.name} in
                 Moodbidri, which began in {alvasFoundation.founded}. The foundation describes itself as built on
                 discipline, punctuality, humility and fulfilment. He is also Chief Commissioner of the Bharat
-                Scouts and Guides for Dakshina Kannada district.
+                Scouts and Guides for Dakshina Kannada district. His 75th birthday, Amrutha Mohanotsava (main
+                event 13 February 2027), aims to raise ₹16 crore for free dialysis and a palliative care hospital.
               </>
             }
           />
@@ -42,6 +43,7 @@ export default function Founder() {
                 { label: "about Alva's Schools", url: alvasFoundation.aboutSource },
                 { label: "foundation vision", url: alvasFoundation.visionSource },
                 { label: "The Hans India", url: "https://www.thehansindia.com/karnataka/ayurveda-educationist-conferred-frav-fellowship-1058113" },
+                { label: "The Hans India, December 2026", url: "https://thehansindia.com/news/cities/bengaluru/dr-mohan-alvas-75th-birthday-to-champion-rs-16-crore-healthcare-mission-1157128" },
                 { label: "Udayavani, December 2026", url: "https://udayavani.com/karnataka/scouts-and-guides-sports-meet-provides-a-platform-to-showcase-students-talents-dr-m-mohan-alva-413964?lang=en" },
                 { label: "Udayavani", url: "https://udayavani.com/karnataka/dr-mohan-alva-conferred-yakshadhruva-mahaposaka-award-polya-honoured-with-yakshadhruva-patla-award-572892?lang=en" },
               ]}

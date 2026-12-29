@@ -33,7 +33,7 @@ export const nudisiri = {
   dates: "6 – 10 January 2027",
   place: "Moodbidri",
   nudisiriEdition: "17th",
-  virasatEdition: "31st",
+  /** Reports differ on the Virasat edition (31st or 32nd), so the site does not state it. */
   theme: "Kannada Manassu: Bhavishyada Kanasu",
   website: "https://alvas.org",
   /** Delegate registration opened 5-6 Dec 2026 (Udayavani, 6 Dec 2026). Public entry is free. */
@@ -47,6 +47,8 @@ export const nudisiri = {
   programmeSource: "https://udayavani.com/karnataka/alvas-nudisiri-virasat-2027-five-day-national-cultural-festival-to-be-held-in-moodbidri-from-january-6-to-10-274367?lang=en",
   /** Udayavani, 12 Dec 2026. */
   vidyarthisiri: { inaugurator: "T.S. Nagabharana", president: "Vishnupriya of Alva's Central School", source: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en" },
+  /** Udayavani, 26 Dec 2026. Presented at the Virasat opening, 6 Jan, 5.30-7 pm. */
+  virasatAward: { name: "Alva's Virasat Award 2027", recipients: ["Pandit Vishwa Mohan Bhatt", "Patla Satish Shetty"], prize: "₹1 lakh", source: "https://udayavani.com/karnataka/alvas-virasat-2027-pandit-vishwa-mohan-bhatt-patla-satish-shetty-to-receive-awards-588265?lang=en" },
   /** Star of Mysore, 22 Dec 2026. */
   award: { name: "Alva's Nudisiri Honorary Award 2027", recipient: "Dr. S.P. Yoganna", source: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award/" },
   source: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/",
@@ -133,9 +135,33 @@ export const alvasNews = [
   {
     date: "6-10 Jan 2027",
     title: "Alva's Nudisiri-Virasat 2027: delegate registration open",
-    text: "The 17th Nudisiri and 31st Virasat run together for five days at Vidyagiri, with Vidyarthisiri for students on 8 January and Yuvasiri on 9 January. Public entry is free; delegates who want five days of stay and meals register online for ₹500.",
+    text: "The 17th Nudisiri and Alva's Virasat run together for five days at Vidyagiri, with Vidyarthisiri for students on 8 January and Yuvasiri on 9 January. Public entry is free; delegates who want five days of stay and meals register online for ₹500.",
     source: { label: "Udayavani, 6 Dec 2026", url: "https://udayavani.com/dakshina-kannada-news/alvas-nudisiri-virasat-2027-delegate-registration-begins-319603" },
     upcoming: true,
+  },
+  {
+    date: "29 Dec 2026",
+    title: "Radio Alva's 88.4 FM, the foundation's community radio station",
+    text: "Set to be inaugurated on 29 December at the Kuvempu Auditorium of Alva's College by Star Sports Kannada presenter Reena D'Souza, with Dr. M. Mohan Alva presiding.",
+    source: { label: "Vartha Bharati, 28 Dec 2026", url: "https://english.varthabharati.in/karavali/radio-alvas-884-fm-to-be-inaugurated-in-moodbidri-on-december-29-2302330" },
+  },
+  {
+    date: "Dec 2026",
+    title: "Amrutha Mohanotsava: Dr. M. Mohan Alva's 75th birthday to fund healthcare",
+    text: "The celebration aims to raise ₹16 crore for about 10,000 free dialysis treatments a year for poorer kidney patients and a palliative care hospital. The main event is on 13 February 2027.",
+    source: { label: "The Hans India, 29 Dec 2026", url: "https://thehansindia.com/news/cities/bengaluru/dr-mohan-alvas-75th-birthday-to-champion-rs-16-crore-healthcare-mission-1157128" },
+  },
+  {
+    date: "26 Dec 2026",
+    title: "Virasat Award 2027 for Pandit Vishwa Mohan Bhatt and Patla Satish Shetty",
+    text: "The Grammy-winning Mohan Veena maestro and the Yakshagana bhagavata will each receive ₹1 lakh, a citation and a memento at the Virasat opening on 6 January.",
+    source: { label: "Udayavani, 26 Dec 2026", url: "https://udayavani.com/karnataka/alvas-virasat-2027-pandit-vishwa-mohan-bhatt-patla-satish-shetty-to-receive-awards-588265?lang=en" },
+  },
+  {
+    date: "26 Dec 2026",
+    title: "Alva's win the state ball badminton double for the 21st time",
+    text: "Representing Dakshina Kannada at the state pre-university ball badminton tournament in Ballari, Alva's boys beat Hassan 2-0 and Alva's girls beat Bengaluru South 2-1.",
+    source: { label: "Udayavani, 26 Dec 2026", url: "https://udayavani.com/karnataka/alvas-teams-win-double-titles-at-state-level-ball-badminton-tournament-797067?lang=en" },
   },
   {
     date: "Dec 2026",
@@ -247,15 +273,15 @@ export const alvasNews = [
   },
 ];
 
-export const guideUpdated = "24 December 2026";
+export const guideUpdated = "29 December 2026";
 /** Same date in ISO format, for structured data and the sitemap. Update both together. */
-export const guideUpdatedISO = "2026-12-24";
+export const guideUpdatedISO = "2026-12-29";
 
 /** Upcoming events, described as schema.org Events. Remove or update them once they have passed. */
 export const alvasEvents = [
   {
     name: "Alva's Nudisiri-Virasat 2027",
-    description: "The 17th Alva's Nudisiri literary festival and 31st Alva's Virasat cultural festival, held together on the theme 'Kannada Manassu: Bhavishyada Kanasu'.",
+    description: "The 17th Alva's Nudisiri literary festival and Alva's Virasat cultural festival, held together on the theme 'Kannada Manassu: Bhavishyada Kanasu'.",
     startDate: "2027-01-06",
     endDate: "2027-01-10",
     venue: "Vidyagiri campus, Moodbidri",

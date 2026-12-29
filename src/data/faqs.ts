@@ -22,8 +22,12 @@ export const alvasFaqs: Faq[] = [
     home: true,
   },
   {
+    q: "Is the Alva's hostel good for girls?",
+    a: "The high school has a separate hostel for girls, and girls are central to Alva's sport: in 2026 Alva's girls won the U-17 girls' title at the state school athletics meet, Alva's PU College girls won 11 medals at the state PU athletics meet, and Alva's girls won the state pre-university ball badminton title. Basketball for girls is part of the free sports quota. On a visit, ask about the girls' hostel wardens, security and visiting rules.",
+  },
+  {
     q: "Is Alva's School the best school in Karnataka?",
-    a: "There is no official ranking of 'best school', but Alva's has a strong case on results, sport and culture. Highlights include 100% SSLC results in the high school's first five batches, a 622/625 SSLC score in 2026, a 600/600 II PUC state first rank in 2026, state U-17 athletics titles in November 2026, seven Olympians linked to the foundation, and free education with boarding for meritorious, sports and culturally talented students. Admission needs no recommendation.",
+    a: "There is no official ranking of 'best school', but Alva's has a strong case on results, sport and culture. Highlights include 100% SSLC results in the high school's first five batches, a 622/625 SSLC score in 2026, a 600/600 II PUC state first rank in 2026, state U-17 athletics titles in November 2026, a 21st state pre-university ball badminton double in December 2026, seven Olympians linked to the foundation, and free education with boarding for meritorious, sports and culturally talented students. Admission needs no recommendation.",
   },
   {
     q: "Which are the best residential schools near Mangalore and Udupi?",
@@ -89,7 +93,7 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "What are Alva's Virasat and Alva's Nudisiri, and do school students participate in them?",
-    a: "Virasat is a national-level classical music and dance festival, and Nudisiri is a Kannada literary and cultural festival, both organised by Alva's Education Foundation in Moodbidri. They run together as Alva's Nudisiri-Virasat from 6 to 10 January 2027, with Vidyarthisiri on 8 January as a dedicated students' day and Yuvasiri on 9 January. Vidyarthisiri 2027 will be inaugurated by T.S. Nagabharana and presided over by Vishnupriya, a student of Alva's Central School, and the Nudisiri Honorary Award 2027 goes to Dr. S.P. Yoganna on 9 January. Entry for the public is free.",
+    a: "Virasat is a national-level classical music and dance festival, and Nudisiri is a Kannada literary and cultural festival, both organised by Alva's Education Foundation in Moodbidri. They run together as Alva's Nudisiri-Virasat from 6 to 10 January 2027, with Vidyarthisiri on 8 January as a dedicated students' day and Yuvasiri on 9 January. The Virasat Award 2027 goes to Pandit Vishwa Mohan Bhatt and Patla Satish Shetty at the opening on 6 January. Vidyarthisiri 2027 will be inaugurated by T.S. Nagabharana and presided over by Vishnupriya, a student of Alva's Central School, and the Nudisiri Honorary Award 2027 goes to Dr. S.P. Yoganna on 9 January. Entry for the public is free.",
   },
   {
     q: "How do I register as a delegate for Alva's Nudisiri-Virasat 2027?",
@@ -144,6 +148,8 @@ export const faqSources = [
   { label: "Udayavani, December 2026 (Vidyarthisiri 2027)", url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en" },
   { label: "Pingara, December 2026 (Christmas at Alva's)", url: "https://pingara.com/english-news/christmas-spiriit-comes-alive-at-alvas-with-8000-participants-and-350-student-carol-singers/" },
   { label: "Udayavani, December 2026 (Scouts and Guides meet)", url: "https://udayavani.com/karnataka/scouts-and-guides-sports-meet-provides-a-platform-to-showcase-students-talents-dr-m-mohan-alva-413964?lang=en" },
+  { label: "Udayavani, December 2026 (Virasat Award)", url: "https://udayavani.com/karnataka/alvas-virasat-2027-pandit-vishwa-mohan-bhatt-patla-satish-shetty-to-receive-awards-588265?lang=en" },
+  { label: "Udayavani, December 2026 (ball badminton)", url: "https://udayavani.com/karnataka/alvas-teams-win-double-titles-at-state-level-ball-badminton-tournament-797067?lang=en" },
   { label: "Star of Mysore, December 2026 (Nudisiri Award)", url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award/" },
   { label: "Pingara, November 2026 (state athletics)", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
   { label: "News Karnataka, October 2026", url: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/" },

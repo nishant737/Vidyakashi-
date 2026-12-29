@@ -19,7 +19,7 @@ const reasons = [
   {
     title: "Sports",
     stat: "State champions",
-    text: `Overall champions at the Karnataka state U-17 school athletics meet in November 2026, with 12 athletes sent to nationals. ${alvasOlympians.athletes.length} Olympians are linked to Alva's.`,
+    text: `Overall champions at the Karnataka state U-17 school athletics meet in November 2026, with 12 athletes sent to nationals, and 21 state pre-university ball badminton double titles. ${alvasOlympians.athletes.length} Olympians are linked to Alva's.`,
     href: "#sports",
   },
   {
@@ -51,7 +51,7 @@ export default function WhyAlvas() {
         <SectionHeader
           dark
           eyebrow="Best school in Karnataka?"
-          title="Why Alva's is counted among Karnataka's best residential schools"
+          title="Why Alva's is counted among the best schools in Karnataka with hostel facilities"
           intro="No school is right for every child, but few in Karnataka combine board results, a large residential campus, state-level sport and classical arts the way Alva's does. Here is the evidence, with sources."
         />
 
@@ -79,6 +79,7 @@ export default function WhyAlvas() {
               { label: "The Tribune, July 2021", url: alvasHostel.tribuneSource },
               { label: "school website", url: alvasHostel.schoolSource },
               { label: "Udayavani, December 2026", url: alvasHostel.newHostelSource },
+              { label: "Udayavani, December 2026 (ball badminton)", url: "https://udayavani.com/karnataka/alvas-teams-win-double-titles-at-state-level-ball-badminton-tournament-797067?lang=en" },
               { label: "Pingara, November 2026", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },
             ]}
           />
