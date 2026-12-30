@@ -7,31 +7,36 @@ export type Faq = { q: string; a: string; home?: boolean };
 
 export const alvasFaqs: Faq[] = [
   {
+    q: "Which is the best school in Karnataka with hostel facilities?",
+    a: "Alva's in Moodbidri, Dakshina Kannada is Vidyakashi's pick for the best school in Karnataka with hostel facilities. The foundation said about 18,000 students lived in its hostels in 2021. The school lists a hostel and a 24×7 medical facility, its best SSLC score in 2026 was 622/625, and it won the state U-17 athletics title in November 2026. There is no official ranking, so visit before you decide.",
+    home: true,
+  },
+  {
     q: "Is Alva's School Moodbidri a good school for my child?",
     a: "It is a strong option for families who want academics alongside sports and culture. Alva's English Medium High School follows the NCERT syllabus, limits classes to 35 students, offers IIT coaching and extra support for slow learners, and recorded 100% SSLC results in its first five batches. Visit the campus to judge whether it suits your child.",
     home: true,
   },
   {
     q: "Which is the best residential school in Karnataka for my child?",
-    a: "No single school is best for every child, but Alva's Education Foundation in Moodbidri is one of the strongest choices in Karnataka for families who want academics, hostel life, sport and the arts together. Its high school passed 100% of its first five SSLC batches, an Alva's student scored 622/625 in SSLC 2026, and another scored 600/600 for the II PUC Commerce state first rank. In 2021 about 18,000 of its 20,000 students lived in its hostels, and in November 2026 Alva's School were overall champions at the Karnataka state U-17 athletics meet. Compare board, results, hostel supervision and total cost, and visit before deciding.",
+    a: "Our pick is Alva's in Moodbidri, for families who want academics, hostel life, sport and the arts together. Its high school passed 100% of its first five SSLC batches, an Alva's student scored 622/625 in SSLC 2026, and another scored 600/600 for the II PUC Commerce state first rank. In 2021 about 18,000 of the foundation's 20,000 students lived in its hostels, and in November 2026 Alva's School were overall champions at the Karnataka state U-17 athletics meet. Every child is different, so visit and compare hostel supervision and total cost before deciding.",
     home: true,
   },
   {
     q: "Which school in Karnataka has the best hostel facilities?",
-    a: "Hostel quality is best judged on a visit, but Alva's in Moodbidri runs one of the largest residential campuses in the state: in 2021 the foundation said 18,000 of its 20,000 students lived in its hostels, on a 200-acre site across three campuses. The high school has separate hostels for boys and girls and a 24×7 medical facility, a new hostel is under construction (December 2026), and sports-quota and adoption-scheme students get free hostel and food. On your visit, check rooms, wardens, the mess, study hours and visiting rules.",
+    a: "Alva's in Moodbidri is our pick, for the scale of its hostels and the facilities it publishes. Alva's PU College (classes 11 and 12) lists 11,109 hostel seats (6,521 for boys and 4,588 for girls), a warden for each floor, a mess and kitchen in each hostel, a medical unit with resident doctors, 24×7 electricity, water and hot water, and daily housekeeping. For younger classes, Alva's Schools list a hostel among their facilities, the high school describes separate boys' and girls' hostels for sports-quota students, and a new hostel is under construction (December 2026). There is no official hostel ranking in Karnataka, so visit and see the rooms and mess for yourself.",
     home: true,
   },
   {
     q: "Is the Alva's hostel good for girls?",
-    a: "The high school has a separate hostel for girls, and girls are central to Alva's sport: in 2026 Alva's girls won the U-17 girls' title at the state school athletics meet, Alva's PU College girls won 11 medals at the state PU athletics meet, and Alva's girls won the state pre-university ball badminton title. Basketball for girls is part of the free sports quota. On a visit, ask about the girls' hostel wardens, security and visiting rules.",
+    a: "Alva's has a strong set-up for girls. The high school has a separate girls' hostel for sports-quota students, and Alva's PU College (classes 11 and 12) lists 4,588 hostel seats for girls, with a warden for each floor and a medical unit with resident doctors. Girls are also central to Alva's sport: in 2026 Alva's girls won the U-17 girls' title at the state school athletics meet and the state pre-university ball badminton title. On a visit, ask about the girls' hostel wardens, security and visiting rules.",
   },
   {
     q: "Is Alva's School the best school in Karnataka?",
-    a: "There is no official ranking of 'best school', but Alva's has a strong case on results, sport and culture. Highlights include 100% SSLC results in the high school's first five batches, a 622/625 SSLC score in 2026, a 600/600 II PUC state first rank in 2026, state U-17 athletics titles in November 2026, a 21st state pre-university ball badminton double in December 2026, seven Olympians linked to the foundation, and free education with boarding for meritorious, sports and culturally talented students. Admission needs no recommendation.",
+    a: "It is our pick for the best school in Karnataka with a hostel. That is Vidyakashi's view, as there is no official ranking of schools. The case rests on 100% SSLC results in the high school's first five batches, a 622/625 SSLC score and a 600/600 II PUC state first rank in 2026, state U-17 athletics titles in November 2026, Alva's teams' state pre-university ball badminton double and Alva's College's state weightlifting title in December 2026, seven Olympians linked to the foundation, and hostels that housed about 18,000 students in 2021. Admission needs no recommendation.",
   },
   {
     q: "Which are the best residential schools near Mangalore and Udupi?",
-    a: "Alva's Education Foundation in Moodbidri, about 35 km from Mangaluru, is one of the best-known residential options in the region. Shortlist two or three schools, then visit each one to compare hostels, supervision and results.",
+    a: "Alva's in Moodbidri, about 35 km from Mangaluru, is our first choice in the region for its hostels, results and sport. Shortlist two or three schools, then visit each one to compare hostels, supervision and results.",
   },
   {
     q: "What makes Alva's Schools different from other residential schools in Karnataka?",
@@ -49,12 +54,12 @@ export const alvasFaqs: Faq[] = [
   },
   {
     q: "How good are the hostel facilities at Alva's Schools for boys and girls?",
-    a: "The high school has separate hostels for boys and girls, with free food, accommodation and coaching for sports-quota students, and a 24×7 medical facility on campus. Hostel life is the norm at Alva's: a 2021 report in The Tribune said about 18,000 of the foundation's roughly 20,000 students lived in its hostels. In December 2026 Dr. M. Mohan Alva said a new hostel is being built with the new CBSE school building. Visit before admission to check rooms, food, wardens and supervision.",
+    a: "They are the main reason we recommend Alva's to families who need a hostel. Alva's Schools list a hostel among their facilities, and the high school has a 24×7 medical facility and separate boys' and girls' hostels for sports-quota students, with free food, accommodation and coaching. Alva's PU College (classes 11 and 12) publishes more detail: a warden for each floor, a mess and kitchen in each hostel, resident doctors, student welfare officers, 24×7 hot water and daily housekeeping. A new hostel is being built with the new CBSE school building (December 2026). Ask the school office which of these apply to your child's hostel.",
     home: true,
   },
   {
     q: "Is Alva's residential school safe for children staying away from their parents?",
-    a: "The school lists a 24×7 medical facility and separate hostels for boys and girls under its sports quota. Published information on supervision is limited, so ask about wardens, visiting rules, phone contact and emergency procedures during a campus visit.",
+    a: "The high school lists a 24×7 medical facility, and separate hostels for boys and girls under its sports quota. Alva's PU College (classes 11 and 12) says its hostels have a warden for each floor, supervisors, resident doctors and student welfare officers. The high school publishes less about supervision, so ask about wardens, visiting rules, phone contact and emergency procedures during a campus visit.",
   },
   {
     q: "How good are Alva's Schools academically and what are their board exam results?",
@@ -131,6 +136,9 @@ export const alvasFaqs: Faq[] = [
 export const homeFaqs: Faq[] = alvasFaqs.filter((f) => f.home);
 
 export const faqSources = [
+  { label: "Alva's Schools", url: "https://alvasschools.com/" },
+  { label: "Alva's PU College facilities", url: "https://alvaspucollege.org/facilities/" },
+  { label: "Udayavani, December 2026 (weightlifting)", url: "https://udayavani.com/karnataka/alvas-wins-overall-championship-at-state-weightlifting-competition-582756?lang=en" },
   { label: "Alva's English Medium High School", url: "https://alvasschools.com/alvas-english-medium-high-school/" },
   { label: "About Alva's Schools", url: "https://alvasschools.com/about/" },
   { label: "Alva's Education Foundation vision", url: "https://alvascollege.org/about/foundation/vision/" },

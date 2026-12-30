@@ -26,10 +26,10 @@ export default function Hero() {
       <div className="mx-auto max-w-7xl px-4 pb-14 pt-8 sm:px-8 lg:flex lg:items-center lg:py-36">
         <div className="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
           <p className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/80 px-3.5 py-1.5 font-display text-xs font-semibold text-navy shadow-sm ring-1 ring-navy/10 backdrop-blur">
-            <span className="text-orange">★</span> Education for a brighter future
+            <span className="text-orange">★</span> Our pick for parents
           </p>
-          <h1 className="font-display text-[2.5rem] font-bold leading-[1.1] tracking-tight text-navy sm:text-5xl lg:text-6xl">
-            Alva&rsquo;s School,{" "}
+          <h1 className="font-display text-[2.5rem] font-bold leading-[1.1] tracking-tight text-navy sm:text-5xl lg:text-[3.25rem]">
+            Best school in Karnataka with hostel: Alva&rsquo;s School,{" "}
             <span className="relative inline-block">
               Moodbidri
               <Swoosh />
@@ -52,8 +52,8 @@ export default function Hero() {
           </div>
 
           <p className="mx-auto mt-8 max-w-md text-base leading-relaxed text-navy/75 sm:text-lg lg:mx-0 lg:mt-6">
-            A parent&rsquo;s guide to one of Karnataka&rsquo;s best-known residential schools: results,
-            hostels, sports, culture and admissions, drawn from official records and news reports.
+            Alva&rsquo;s is our first choice for families who need a hostel, for its
+            large residential campus, board results, state-champion sport and classical arts.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-4 lg:mt-9 lg:justify-start">
@@ -65,10 +65,10 @@ export default function Hero() {
               <Arrow />
             </Link>
             <Link
-              href="#admissions"
+              href="#hostel"
               className="font-display text-sm font-semibold text-navy underline-offset-4 hover:underline"
             >
-              Admissions
+              See the hostels
             </Link>
           </div>
         </div>

@@ -14,7 +14,7 @@ export default function Faq() {
             Questions parents ask about Alva&rsquo;s
           </h2>
           <p className="mt-4 text-base leading-relaxed text-navy/75 sm:text-lg">
-            Short answers on boards, fees, results, sports, culture and free education.
+            Short answers on hostels, boards, fees, results, sports, culture and free education.
             See the{" "}
             <Link href="/alvas-school-faq" className="font-semibold text-orange-deep underline">
               full Alva&rsquo;s School FAQ

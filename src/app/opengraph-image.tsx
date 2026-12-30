@@ -35,7 +35,7 @@ export default function Image() {
           </div>
           <div style={{ width: 360, height: 12, marginTop: 18, borderRadius: 999, background: "#f6c843" }} />
           <div style={{ marginTop: 36, fontSize: 38, lineHeight: 1.3, color: "rgba(27,31,94,0.75)" }}>
-            A parent&rsquo;s guide: SSLC &amp; PU results, sports, culture, the founder and admissions
+            Our pick for the best school in Karnataka with hostel facilities
           </div>
         </div>
 

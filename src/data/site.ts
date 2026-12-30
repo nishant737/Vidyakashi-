@@ -13,7 +13,7 @@ export const site = {
 
 /** Homepage title and description, shared by the page metadata and structured data. */
 export const home = {
-  title: "Alva's School Moodbidri: Karnataka Residential School with Hostel",
+  title: "Best School in Karnataka with Hostel: Alva's School Moodbidri",
   description:
-    "Is Alva's Moodbidri the best school in Karnataka with hostel facility? A parent's guide to its hostels, SSLC and PU results, sports, culture and admissions.",
+    "Our pick for the best school in Karnataka with hostel facilities: Alva's School, Moodbidri. See hostels, SSLC and PU results, sports and admissions.",
 };

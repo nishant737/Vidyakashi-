@@ -140,9 +140,15 @@ export const alvasNews = [
     upcoming: true,
   },
   {
+    date: "Dec 2026",
+    title: "Alva's are overall state weightlifting champions",
+    text: "At the State Weightlifting Championship in Davangere, Alva's College won the overall team title, finishing first in the U-17 boys', U-17 girls', U-20 girls' and women's categories. Maithri and Monisha won Best Lifter awards.",
+    source: { label: "Udayavani, 29 Dec 2026", url: "https://udayavani.com/karnataka/alvas-wins-overall-championship-at-state-weightlifting-competition-582756?lang=en" },
+  },
+  {
     date: "29 Dec 2026",
     title: "Radio Alva's 88.4 FM, the foundation's community radio station",
-    text: "Set to be inaugurated on 29 December at the Kuvempu Auditorium of Alva's College by Star Sports Kannada presenter Reena D'Souza, with Dr. M. Mohan Alva presiding.",
+    text: "The station was scheduled to be inaugurated on 29 December at the Kuvempu Auditorium of Alva's College by Star Sports Kannada presenter Reena D'Souza, with Dr. M. Mohan Alva presiding.",
     source: { label: "Vartha Bharati, 28 Dec 2026", url: "https://english.varthabharati.in/karavali/radio-alvas-884-fm-to-be-inaugurated-in-moodbidri-on-december-29-2302330" },
   },
   {
@@ -273,9 +279,9 @@ export const alvasNews = [
   },
 ];
 
-export const guideUpdated = "29 December 2026";
+export const guideUpdated = "30 December 2026";
 /** Same date in ISO format, for structured data and the sitemap. Update both together. */
-export const guideUpdatedISO = "2026-12-29";
+export const guideUpdatedISO = "2026-12-30";
 
 /** Upcoming events, described as schema.org Events. Remove or update them once they have passed. */
 export const alvasEvents = [
@@ -301,11 +307,27 @@ export const alvasHostel = {
   tribuneSource: "https://www.tribuneindia.com/news/schools/from-atlanta-to-tokyo-this-karnataka-institute-has-sent-7-olympians-285380",
   /** From the high school's website. */
   schoolFacts: [
+    "A hostel is listed among the main facilities of Alva's Schools",
     "Separate hostels for boys and girls, with free food, accommodation and coaching for sports-quota students",
     "24×7 medical facility on campus",
     "Transport available, and a special fee concession for local students",
   ],
   schoolSource: "https://alvasschools.com/alvas-english-medium-high-school/",
+  /** From the facilities page of Alva's PU College (checked 30 Dec 2026). Always label these as the PU College's. */
+  pu: {
+    totalSeats: "11,109",
+    boysSeats: "6,521",
+    girlsSeats: "4,588",
+    facts: [
+      "One warden for each floor, plus supervisors",
+      "A mess and kitchen in each hostel",
+      "Hostel medical unit with resident doctors, and a rest room for unwell students",
+      "Student welfare officers who follow each student's health and academic progress",
+      "24×7 electricity, water and hot water",
+      "Daily housekeeping, and a paid laundry service",
+    ],
+    source: "https://alvaspucollege.org/facilities/",
+  },
   /** Udayavani, 5 Dec 2026. */
   newHostel: "A new CBSE school building and hostel are under construction (December 2026)",
   newHostelSource: "https://udayavani.com/karnataka/alvas-prioritises-nurturing-responsible-and-value-driven-citizens-alongside-academic-education-dr-m-mohan-alva-005552?lang=en",

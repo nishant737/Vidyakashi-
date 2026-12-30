@@ -5,10 +5,10 @@ import Logo from "./Logo";
 const links = [
   { href: "/", label: "Home", active: true },
   { href: "#why-alvas", label: "Why Alva's" },
-  { href: "#news", label: "News" },
-  { href: "#academics", label: "Academics" },
-  { href: "#sports", label: "Sports" },
   { href: "#hostel", label: "Hostel" },
+  { href: "#academics", label: "Academics" },
+  { href: "#news", label: "News" },
+  { href: "#sports", label: "Sports" },
   { href: "#culture", label: "Culture" },
   { href: "#admissions", label: "Admissions" },
   { href: "#faq", label: "FAQ" },

@@ -46,7 +46,7 @@ export const school = {
   address: { ...moodbidriAddress, streetAddress: alvasSchool.address.street },
   parentOrganization: { "@id": id("alvas-foundation") },
   amenityFeature: [
-    "Separate hostels for boys and girls",
+    "Hostel",
     "24x7 medical facility",
     "400 m synthetic athletics track",
   ].map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),

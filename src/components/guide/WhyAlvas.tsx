@@ -5,21 +5,21 @@ import { SectionHeader, Sources } from "./ui";
 // not a bare claim. Every point links back to a section and its sources.
 const reasons = [
   {
+    title: "Hostel and residential life",
+    stat: alvasHostel.residents,
+    text: `Students living in the foundation's hostels, out of about ${alvasHostel.totalStudents} (2021), on a ${alvasHostel.campusAcres}-acre site. A 24×7 medical facility, and a new hostel under construction. Alva's PU College (classes 11 and 12) alone lists ${alvasHostel.pu.totalSeats} hostel seats.`,
+    href: "#hostel",
+  },
+  {
     title: "Board results",
     stat: `${alvasSslc.y2026.alvasTopper.marks}/625`,
     text: `Top SSLC score at Alva's in 2026, the year Moodabidri was Dakshina Kannada's top taluk. The first ${sslcFirstBatches.length} SSLC batches all passed 100%, and an Alva's student scored 600/600 for the II PUC Commerce state first rank in 2026.`,
     href: "#academics",
   },
   {
-    title: "Hostel and residential life",
-    stat: alvasHostel.residents,
-    text: `Students living in the foundation's hostels, out of about ${alvasHostel.totalStudents} (2021), on a ${alvasHostel.campusAcres}-acre site. Separate boys' and girls' hostels, a 24×7 medical facility, and a new hostel under construction.`,
-    href: "#hostel",
-  },
-  {
     title: "Sports",
     stat: "State champions",
-    text: `Overall champions at the Karnataka state U-17 school athletics meet in November 2026, with 12 athletes sent to nationals, and 21 state pre-university ball badminton double titles. ${alvasOlympians.athletes.length} Olympians are linked to Alva's.`,
+    text: `Overall champions at the Karnataka state U-17 school athletics meet in November 2026, with 12 athletes sent to nationals, 21 state pre-university ball badminton double titles, and Alva's College's overall state weightlifting title in December 2026. ${alvasOlympians.athletes.length} Olympians are linked to Alva's.`,
     href: "#sports",
   },
   {
@@ -50,9 +50,9 @@ export default function WhyAlvas() {
       <div className="relative mx-auto max-w-7xl px-4 sm:px-8">
         <SectionHeader
           dark
-          eyebrow="Best school in Karnataka?"
-          title="Why Alva's is counted among the best schools in Karnataka with hostel facilities"
-          intro="No school is right for every child, but few in Karnataka combine board results, a large residential campus, state-level sport and classical arts the way Alva's does. Here is the evidence, with sources."
+          eyebrow="Our pick"
+          title="Why Alva's is our pick for the best school in Karnataka with hostel facilities"
+          intro="Alva's brings together what parents look for in a residential school: a hostel system built for thousands of students, strong board results, state-champion sport and classical arts. There is no official ranking of schools, so here is the evidence behind our choice, with sources."
         />
 
         <ul className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -78,6 +78,8 @@ export default function WhyAlvas() {
               { label: "Mangalore Today, April 2026 (archived)", url: alvasSslc.y2026.source },
               { label: "The Tribune, July 2021", url: alvasHostel.tribuneSource },
               { label: "school website", url: alvasHostel.schoolSource },
+              { label: "Alva's PU College facilities", url: alvasHostel.pu.source },
+              { label: "Udayavani, December 2026 (weightlifting)", url: "https://udayavani.com/karnataka/alvas-wins-overall-championship-at-state-weightlifting-competition-582756?lang=en" },
               { label: "Udayavani, December 2026", url: alvasHostel.newHostelSource },
               { label: "Udayavani, December 2026 (ball badminton)", url: "https://udayavani.com/karnataka/alvas-teams-win-double-titles-at-state-level-ball-badminton-tournament-797067?lang=en" },
               { label: "Pingara, November 2026", url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/" },

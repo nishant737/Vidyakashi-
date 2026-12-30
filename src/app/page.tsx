@@ -40,10 +40,10 @@ export default function Home() {
         <Hero />
         <Overview />
         <WhyAlvas />
-        <News />
-        <Academics />
-        <Sports />
         <Hostel />
+        <Academics />
+        <News />
+        <Sports />
         <Culture />
         <Founder />
         <Admissions />
